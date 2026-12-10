@@ -8,7 +8,7 @@ Postdoctoral researcher at the University of Cambridge, working on 3D reconstruc
 - 🖼️ [One-shot Photo Retouching](https://github.com/faziletgokbudak/One-shot-Photo-Retouching): One-shot Detail Retouching with Patch Space Neural Transformation Blending (CVMP 2023)
 - 🌦️ [Transient Attribute Transfer](https://github.com/faziletgokbudak/Transient-Attribute-Transfer): changing a scene's time of day, weather or season with diffusion models (poster, WiML @ NeurIPS 2024)
 
-**Personal projects** (implemented from scratch)
+**Personal projects**
 
 - 🧩 [diffusion-inpainting](https://github.com/faziletgokbudak/diffusion-inpainting): DDPM sampling vs. score distillation for image inpainting, in PyTorch
 - 🧬 [helix-flow-matching](https://github.com/faziletgokbudak/helix-flow-matching): a flow-matching transformer (with RoPE) that generates 3D helices
