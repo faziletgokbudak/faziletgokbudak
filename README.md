@@ -11,6 +11,6 @@ Postdoctoral researcher at the University of Cambridge, working on 3D reconstruc
 **Personal projects**
 
 - 🧩 [diffusion-inpainting](https://github.com/faziletgokbudak/diffusion-inpainting): DDPM sampling vs. score distillation for image inpainting, in PyTorch
-- 🧬 [helix-flow-matching](https://github.com/faziletgokbudak/helix-flow-matching): a flow-matching transformer (with RoPE) that generates 3D helices
+- 🧬 [protein-flow-matching](https://github.com/faziletgokbudak/helix-flow-matching): a flow-matching transformer (with RoPE) that generates protein shapes
 
 🌐 [Website](https://faziletgokbudak.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=tuSP_hoAAAAJ) · 💼 [LinkedIn](https://www.linkedin.com/in/fazilet-gokbudak-b71609b4)
